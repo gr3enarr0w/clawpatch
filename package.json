@@ -17,6 +17,16 @@
     "LICENSE"
   ],
   "type": "module",
+  "exports": {
+    "./workflow-report": {
+      "types": "./dist/workflow-report.d.ts",
+      "import": "./dist/workflow-report.js"
+    },
+    "./workflow-report-ledger": {
+      "types": "./dist/workflow-report-ledger.d.ts",
+      "import": "./dist/workflow-report-ledger.js"
+    }
+  },
   "scripts": {
     "build": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\" && tsc -p tsconfig.build.json",
     "prepack": "pnpm run build",
