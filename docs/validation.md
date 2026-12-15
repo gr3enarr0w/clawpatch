@@ -45,3 +45,19 @@ Current limitations:
 - no `--skip-*` validation flags
 - no targeted test command generation per finding
 - no parallel batch revalidation
+
+## Report-only workflow integration
+
+Use the `clawpatch/workflow-report` package entry from a trusted workflow
+host. It is separate from `clawpatch fix`, SARIF import, provider calls, and
+repository or repair-queue state. It is not a standalone shell command.
+
+The host must authorize the exact run and approved immutable Git snapshot,
+resolve the pinned scanner policy, and provide a durable operation ledger.
+The ledger must reject changed scope for the same operation and recover a
+previous receipt rather than replay an ambiguous scanner dispatch. No caller
+checkout, command, or linter configuration is accepted by this interface.
+On a local POSIX host, `clawpatch/workflow-report-ledger` supplies the
+owner-private disk ledger. An unresolved claim requires reconciliation;
+it is never retried automatically.
+Missing detector coverage is incomplete, not clean.
