@@ -61,3 +61,9 @@ On a local POSIX host, `clawpatch/workflow-report-ledger` supplies the
 owner-private disk ledger. An unresolved claim requires reconciliation;
 it is never retried automatically.
 Missing detector coverage is incomplete, not clean.
+
+The optional `clawpatch/workflow-report-gateway` adapter provides handlers for
+`clawpatch.workflowReport.start` and `clawpatch.workflowReport.get`. The
+OpenClaw host must register these with the appropriate operator scope and bind
+them to the authenticated requester and native approval. Importing the adapter
+does not register a method or grant permissions.

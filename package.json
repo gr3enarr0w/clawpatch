@@ -22,6 +22,10 @@
       "types": "./dist/workflow-report.d.ts",
       "import": "./dist/workflow-report.js"
     },
+    "./workflow-report-gateway": {
+      "types": "./dist/workflow-report-gateway.d.ts",
+      "import": "./dist/workflow-report-gateway.js"
+    },
     "./workflow-report-ledger": {
       "types": "./dist/workflow-report-ledger.d.ts",
       "import": "./dist/workflow-report-ledger.js"
